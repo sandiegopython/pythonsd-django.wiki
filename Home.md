@@ -12,6 +12,7 @@ Some topics to get started:
 - lightning talks and presentations materials
   - http://www.meetup.com/pythonsd/pages/Data_Science_Poster-Demos
 - lightning talks ideas
+  - 
 - Sat. study group volunteers roster
    - http://www.meetup.com/pythonsd/pages/On-Boarding_Team
    - http://www.meetup.com/pythonsd/pages/Mentoring_newcomers_at_Saturday_Meetups/
